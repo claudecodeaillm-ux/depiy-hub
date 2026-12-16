@@ -1,12 +1,27 @@
 <!doctype html>
-<html lang="ko" data-dp-version="v18">
+<html lang="ko" data-dp-version="v19">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' data: blob: https:; media-src 'self' blob: https://*.supabase.co; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://cdn.jsdelivr.net; frame-src 'self' https://*.supabase.co; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script id="dp-v15-guard">/* v15: 클릭재킹 방지(프레임에 끼워 넣으면 벗어나거나 숨긴다). GitHub Pages는 X-Frame-Options 헤더를 못 내려서 클라이언트에서 막아요. */(function(){try{if(window.top===window.self)return;window.top.location.replace(window.self.location.href);}catch(e){try{document.documentElement.style.display='none';}catch(_){}}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>De_piy Hub · 드피 허브</title>
+<title>De_piy Hub · 드피 허브 — 대화·피드·미디어 커뮤니티</title>
+<meta name="description" content="드피 허브(De_piy Hub)는 대화·피드·쇼츠·서버 채널·DM을 한곳에 모은 커뮤니티예요. 관심사로 모여 글을 남기고, 스파크와 에코로 반응하고, 라이브 스레드에서 이어서 이야기해 보세요.">
+<link rel="canonical" href="https://claudecodeaillm-ux.github.io/depiy-hub/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="De_piy Hub · 드피 허브">
+<meta property="og:title" content="De_piy Hub · 드피 허브">
+<meta property="og:description" content="말이 흐르고, 사람이 모이는 곳. 대화·피드·쇼츠·DM을 한 화면에서 이어 쓰는 커뮤니티, 드피 허브예요.">
+<meta property="og:url" content="https://claudecodeaillm-ux.github.io/depiy-hub/">
+<meta property="og:image" content="https://claudecodeaillm-ux.github.io/depiy-hub/icon-512.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="De_piy Hub · 드피 허브">
+<meta name="twitter:description" content="말이 흐르고, 사람이 모이는 곳. 대화·피드·쇼츠·DM을 한 화면에서 이어 쓰는 커뮤니티예요.">
+<meta name="twitter:image" content="https://claudecodeaillm-ux.github.io/depiy-hub/icon-512.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"De_piy Hub · 드피 허브","url":"https://claudecodeaillm-ux.github.io/depiy-hub/","description":"대화·피드·쇼츠·서버 채널·DM을 한곳에 모은 커뮤니티","inLanguage":"ko"}</script>
 <meta name="theme-color" content="#F8935F">
 <script>/* v12: 저장된 화면 테마를 첫 페인트 전에 적용 */try{if(localStorage.getItem("depiy_theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <meta name="mobile-web-app-capable" content="yes">
@@ -2219,6 +2234,89 @@ html[data-theme="light"] #loginGate .u402-github{
   .dp18-cube-face{box-shadow:none}
 }
 </style>
+
+<style id="dp-v19">
+/* =====================================================================
+   v19 — 정돈된 타이포·여백 · 카드 질감 · 촉각 마이크로 인터랙션
+   참고: 60fps.design(부드러운 모바일 모션), saaspo·land-book(타이포·여백),
+   inspora(질감), footer.design(푸터). v18 레이어 위에 얹기만 한다.
+   ===================================================================== */
+:root{
+  --e19-spring:cubic-bezier(.22,1.25,.36,1);
+  --e19-out:cubic-bezier(.22,.61,.36,1);
+  --e19-shadow:0 1px 2px rgba(0,0,0,.22),0 12px 32px -20px rgba(0,0,0,.55);
+  --e19-shadow-hi:0 2px 4px rgba(0,0,0,.24),0 20px 44px -22px rgba(0,0,0,.65);
+}
+body{text-rendering:optimizeLegibility;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{letter-spacing:-.03em;text-wrap:balance}
+p{text-wrap:pretty}
+::selection{background:color-mix(in srgb,var(--depiy-orange) 55%,transparent);color:#fff}
+
+/* 카드 질감: 이중 그림자 + 안쪽 빛 + 살짝 큰 반경 */
+.post,.composer,.pf-card,.lounge-card,.trend,.side-col,.person,.admin-card{
+  border-radius:18px;box-shadow:var(--e18-hair),var(--e19-shadow);
+}
+@media (hover:hover){
+  .post:not(.xpost):hover,.person:hover,.admin-card:hover{box-shadow:var(--e18-hair),var(--e19-shadow-hi)}
+}
+.post-body,.xp-body{line-height:1.68;letter-spacing:-.008em}
+.composer{transition:border-color .22s var(--e19-out),box-shadow .22s var(--e19-out)}
+.composer:focus-within{border-color:var(--orange-line);box-shadow:var(--e18-hair),var(--e19-shadow),0 0 0 4px color-mix(in srgb,var(--depiy-orange) 14%,transparent)}
+
+/* 버튼·탭 촉각: 눌리는 깊이와 스프링 복귀 (60fps 감각) */
+.btn,.act,.tool-btn,.nav-item,.login-tab,.x-tab,.admin-tab,.space,.dp18-btn{
+  transition:transform .18s var(--e19-spring),background-color .18s var(--e19-out),color .18s var(--e19-out),border-color .18s var(--e19-out),box-shadow .22s var(--e19-out);
+}
+.btn:active,.tool-btn:active,.dp18-btn:active{transform:scale(.965)}
+.act:active{transform:scale(.94)}
+.nav-item:active,.login-tab:active,.x-tab:active{transform:scale(.98)}
+.space:active{transform:scale(.92)}
+.btn:not(.ghost):not(.danger):hover{transform:translateY(-1px)}
+.btn:not(.ghost):not(.danger):active{transform:translateY(0) scale(.97)}
+
+/* 하단 탭바: 유리 질감 + 활성 아이콘 팝 */
+.bottom-nav{backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4)}
+.bottom-nav button,.bottom-nav a{transition:transform .2s var(--e19-spring),color .18s var(--e19-out)}
+.bottom-nav button:active,.bottom-nav a:active{transform:scale(.9)}
+.bottom-nav .active svg,.bottom-nav [aria-current] svg{animation:dp19-pop .38s var(--e19-spring)}
+@keyframes dp19-pop{0%{transform:scale(.8)}55%{transform:scale(1.18)}100%{transform:scale(1)}}
+
+/* 스크롤바·포커스 다듬기 */
+*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--depiy-orange) 35%,transparent) transparent}
+:focus-visible{outline-offset:3px}
+
+/* ---------- 공개 소개 영역 (로그인 없이 보이는 첫 화면) ---------- */
+#loginGate .dp19-intro{margin:0 0 18px;font-size:13.5px;line-height:1.75;color:var(--text-dim);max-width:430px;word-break:keep-all}
+#loginGate .dp19-intro b{color:var(--text);font-weight:750}
+#loginGate .dp19-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 4px;padding:0;list-style:none}
+#loginGate .dp19-chips li{padding:5px 11px;border-radius:999px;font-size:11.5px;font-weight:700;color:var(--text-dim);
+  background:color-mix(in srgb,var(--depiy-orange) 9%,transparent);
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--depiy-orange) 24%,transparent)}
+/* footer.design 감각: 소개 패널 하단 링크 푸터 */
+#loginGate .dp19-foot{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:14px 0 0;padding-top:14px;
+  border-top:1px solid var(--dp-hair,var(--line));font-size:11.5px;color:var(--text-mute)}
+#loginGate .dp19-foot a{color:var(--text-dim);text-decoration:none;transition:color .16s var(--e19-out)}
+#loginGate .dp19-foot a:hover{color:var(--depiy-orange)}
+#loginGate .dp19-foot .dp19-ver{margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+
+/* 모바일: 소개 패널을 로그인 카드 위에 쌓아 공개 소개가 보이게 */
+@media (max-width:900px){
+  #loginGate{flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:22px 16px 28px}
+  #loginGate .dp-gate-art{display:flex;flex:none;width:100%;max-width:430px;padding:6px 4px 14px;border-right:0;gap:14px}
+  #loginGate .dp-art-brand{display:none}
+  #loginGate .dp-art-copy{max-width:none}
+  #loginGate .dp-art-h{font-size:25px;margin-bottom:10px}
+  #loginGate .dp-art-sub{margin-bottom:12px}
+  #loginGate .dp-art-list{display:none}
+  #loginGate .dp19-intro{margin-bottom:12px;font-size:13px}
+  #loginGate .login-card{margin:0 auto;width:100%}
+  #loginGate .dp-art-foot{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .btn,.act,.tool-btn,.nav-item,.login-tab,.x-tab,.space,.bottom-nav button,.bottom-nav a{transition:none}
+  .bottom-nav .active svg,.bottom-nav [aria-current] svg{animation:none}
+}
+</style>
 </head>
 <body class="logged-out">
 <div id="statusBanner" class="status-banner" hidden role="status"></div>
@@ -2244,12 +2342,14 @@ html[data-theme="light"] #loginGate .u402-github{
     <i class="dp-beam" style="--x:71%;--d:-6.4s;--t:9.5s"></i>
   </div>
 
-  <aside class="dp-gate-art" aria-hidden="true">
+  <aside class="dp-gate-art" aria-label="드피 허브 소개">
     <div class="dp-art-brand"><span class="dp-art-mark">D</span><span class="dp-art-word">De_piy Hub</span></div>
     <div class="dp-art-copy">
       <p class="dp-art-kicker">커뮤니티 · 한 곳에서</p>
       <h1 class="dp-art-h">말이 흐르고,<br>사람이 모이는 곳.</h1>
       <p class="dp-art-sub">광장 · 쇼츠 · 서버 · DM · 라이브 스레드를 한 화면에서 이어 씁니다.</p>
+      <p class="dp19-intro"><b>드피 허브</b>는 관심사로 모이는 작은 커뮤니티예요. 가입하면 광장에 글을 남기고 쇼츠를 넘기며, 서버 채널과 1:1 DM에서 대화를 이어갈 수 있어요. 스파크와 에코로 가볍게 반응하고, 스티커 스튜디오로 꾸민 글도 올릴 수 있습니다. 처음 오셨다면 회원가입 탭에서 닉네임과 아이디만 정하면 바로 시작해요.</p>
+      <ul class="dp19-chips" aria-label="드피 허브에서 할 수 있는 것"><li>광장 피드</li><li>쇼츠</li><li>서버 채널</li><li>1:1 DM</li><li>라이브 스레드</li><li>스티커 스튜디오</li></ul>
       <ul class="dp-art-list">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12z"/></svg>스파크와 에코로 반응하기</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m10 9 5 3-5 3z"/></svg>쇼츠는 십자 바퀴로 넘기기</li>
@@ -2257,6 +2357,12 @@ html[data-theme="light"] #loginGate .u402-github{
       </ul>
     </div>
     <p class="dp-art-foot"><i></i>드피 허브 커뮤니티</p>
+    <nav class="dp19-foot" aria-label="드피 허브 안내 링크">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="mailto:depiy.hub@gmail.com">문의</a>
+      <span class="dp19-ver">De_piy Hub v19</span>
+    </nav>
   </aside>
 
   <div class="login-card">
@@ -2521,7 +2627,7 @@ html[data-theme="light"] #loginGate .u402-github{
 <!-- 라이트박스 모달 -->
 <!-- ================= v18: 스티커 스튜디오 · 새 기능 시트 ================= -->
 <div id="dpStickerSheet" class="dp18-sheet" role="dialog" aria-modal="true" aria-label="스티커 스튜디오"></div>
-<div id="dpWhatNew" class="dp18-sheet" role="dialog" aria-modal="true" aria-label="v18 새 기능">
+<div id="dpWhatNew" class="dp18-sheet" role="dialog" aria-modal="true" aria-label="v19 새 기능">
 </div>
 
 <div id="lightbox" class="lightbox">
@@ -7792,7 +7898,7 @@ boot();
    ===================================================================== */
 (() => {
   'use strict';
-  const VERSION = 'v18';
+  const VERSION = 'v19';
   if (window.DP_V18 && window.DP_V18.version === VERSION) return;
 
   const D = document, W = window;
@@ -8056,10 +8162,10 @@ boot();
     const box = D.createElement('section');
     box.id = 'dpShowcase';
     box.className = 'dp18-show';
-    box.setAttribute('aria-label', 'v18 쇼케이스');
+    box.setAttribute('aria-label', 'v19 쇼케이스');
     box.innerHTML = `
       <div class="dp18-show-head">
-        <span class="dp18-chip"><i></i>v18</span>
+        <span class="dp18-chip"><i></i>v19</span>
         <b>3D 쇼케이스</b>
         <button type="button" class="dp18-show-x" data-dp18="showHide" aria-label="쇼케이스 닫기">✕</button>
       </div>
@@ -8563,12 +8669,15 @@ function addSticker(emoji) {
   /* ---------------- v18 새 기능 시트 ---------------- */
   function whatNewHTML() {
     return `<div class="dp18-sheet-box" role="document">
-      <div class="dp18-sheet-head"><h3>✨ v18에서 새로 생긴 것</h3>
+      <div class="dp18-sheet-head"><h3>✨ v19에서 새로 생긴 것</h3>
         <span class="dp18-chip"><i></i>업그레이드</span>
         <button type="button" class="dp18-x" data-dp18="wnClose" aria-label="닫기">✕</button></div>
       <div class="dp18-st-body">
         <div class="dp-lottie" id="dpWnFx" style="width:96px;height:96px;margin:0 auto 6px"></div>
         <ul class="dp18-what">
+          <li><span class="i">🌿</span><div><b>첫 화면 소개</b><p>로그인 전에도 허브가 어떤 곳인지 소개와 안내 링크가 보여요. 검색·공유 미리보기도 함께 정돈했어요.</p></div></li>
+          <li><span class="i">🪶</span><div><b>타이포·여백·질감</b><p>글줄 간격과 카드 그림자, 유리 질감을 다듬어 오래 봐도 피로하지 않게 했어요.</p></div></li>
+          <li><span class="i">👆</span><div><b>촉각 모션</b><p>버튼·탭·하단 바가 눌리는 깊이와 스프링 복귀로 더 부드럽게 반응해요.</p></div></li>
           <li><span class="i">🎨</span><div><b>스티커 스튜디오</b><p>캔버스에 스티커·글자를 올리고 끌어서 돌려 글에 바로 첨부해요. Konva 엔진.</p></div></li>
           <li><span class="i">🧊</span><div><b>3D 카드</b><p>피드·프로필 카드가 손끝을 따라 기울고 빛이 흐르며, 쇼케이스는 끌어서 돌릴 수 있어요. (LUME 3D는 버튼으로 켜기)</p></div></li>
           <li><span class="i">⚡</span><div><b>모션</b><p>카드·탭·서랍·로그인 진입이 스프링으로 흐르고, 스파크·에코를 누르면 별가루가 터져요. Motion + Anime.js.</p></div></li>
@@ -8643,7 +8752,7 @@ function addSticker(emoji) {
       btn.id = 'dpNavFx';
       btn.type = 'button';
       btn.className = 'dp18-navfx';
-      btn.innerHTML = '<span class="ni">✨</span><span class="grow ell">새 기능</span><em>v18</em>';
+      btn.innerHTML = '<span class="ni">✨</span><span class="grow ell">새 기능</span><em>v19</em>';
       const tut = $('[data-act="startTutorial"]', scroll);
       const legal = $('.nav-legal', scroll);
       if (tut && tut.parentNode) tut.parentNode.insertBefore(btn, tut.nextSibling);
@@ -8653,7 +8762,7 @@ function addSticker(emoji) {
     const legal = $('.nav-legal', nav);
     if (legal && !$('#dpVer')) {
       const v = D.createElement('span');
-      v.id = 'dpVer'; v.className = 'dp18-ver'; v.textContent = 'v18 · dp';
+      v.id = 'dpVer'; v.className = 'dp18-ver'; v.textContent = 'v19 · dp';
       legal.appendChild(v);
     }
   }
@@ -8747,7 +8856,7 @@ function addSticker(emoji) {
   function boot() {
     const html = D.documentElement;
     html.setAttribute('data-dp-version', VERSION);
-    try { console.info('%cDe_piy Hub v18%c 모션·3D·스티커', 'background:#F8935F;color:#1a1209;font-weight:800;padding:2px 4px;border-radius:4px', 'color:#9d9da8'); } catch (_) {}
+    try { console.info('%cDe_piy Hub v19%c 소개·타이포·촉각 모션', 'background:#F8935F;color:#1a1209;font-weight:800;padding:2px 4px;border-radius:4px', 'color:#9d9da8'); } catch (_) {}
     enhancedLibs();
     hook();
     // 첫 화면 뒤, 여유 있을 때 작은 라이브러리만 미리 받아 둔다
@@ -8790,7 +8899,7 @@ function addSticker(emoji) {
         const box = D.createElement('div');
         box.innerHTML = `<div class="dp-scroll"><div class="col x-col"><article class="post xpost" data-post="demo"><div class="xp-grid"><div class="xp-main">
           <div class="post-head"><b>드피</b><small>방금</small></div>
-          <p class="xp-body">v18 로컬 테스트 카드</p>
+          <p class="xp-body">v19 로컬 테스트 카드</p>
           <div class="acts"><button class="act spark" data-act="spark" data-id="demo">${'<span>0</span>'}</button><button class="act echo" data-act="echo" data-id="demo"><span>0</span></button></div>
         </div></div></article><div class="empty">아직 글이 없어요. 첫 스파크를 터뜨려 보세요</div></div></div>`;
         main.appendChild(box);
@@ -8810,7 +8919,7 @@ function addSticker(emoji) {
       },
       exportPNG(n) { return (exportPNG(n || 220) || '').slice(0, 40); },
       studioAdd(e) { addSticker(e || '✨'); return itemNodes().length; },
-      studioAddText(t) { const i = $('#dpStText'); if (i) i.value = t || '드피 허브 v18'; addText(); return itemNodes().length; },
+      studioAddText(t) { const i = $('#dpStText'); if (i) i.value = t || '드피 허브 v19'; addText(); return itemNodes().length; },
       layerCount() { return itemNodes().length; }
     }
   };

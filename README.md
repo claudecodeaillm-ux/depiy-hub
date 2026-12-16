@@ -3,7 +3,7 @@
 대화·피드·미디어를 한곳에 모은 올인원 커뮤니티. 단일 HTML로 동작하는 웹 빌드입니다.
 
 - 라이브: https://claudecodeaillm-ux.github.io/depiy-hub/
-- 버전: v18 — 모션 · 3D · 스티커 전면 업그레이드
+- 버전: v19 — 공개 소개 · 타이포/질감 · 촉각 모션 업그레이드
 - 인증: Supabase Auth (이메일/비밀번호, 소셜 로그인)
 - 스택: Vanilla JS + Tailwind CDN + Lucide + Supabase JS
 - 브랜드 컬러: `#F8935F`
@@ -17,6 +17,13 @@
 | 💬 라이브 스레드 | 실시간으로 쌓이는 반응 댓글 |
 | 🎬 워치파티 | 영상과 음성 수다를 함께 |
 | 🎙️ 플로팅 라운지 | 상단에 떠 있는 음성 라운지 |
+
+## v19에 더해진 것
+
+- 로그인 첫 화면 공개 소개 영역 (모바일 포함) + meta description · OG/Twitter 태그 · canonical
+- `sitemap.xml`, `robots.txt` 추가 (Search Console 제출용)
+- 타이포·여백·카드 질감(이중 그림자) · 버튼/탭/하단 바 촉각 마이크로 인터랙션
+- 기존 v18 모션(Motion/Anime/Lottie/Konva/LUME) 유지, 위에 레이어로 얹음
 
 ## v18에 더해진 것
 
@@ -33,6 +40,7 @@
 | 파일 | 설명 |
 | --- | --- |
 | `index.html` | 앱 전체 (단일 HTML) |
-| `sw.js` | 서비스 워커 (`depiy-v18`) |
+| `sw.js` | 서비스 워커 (`depiy-v19`) |
+| `sitemap.xml`, `robots.txt` | 검색 색인용 사이트맵·크롤러 안내 |
 | `manifest.webmanifest` | PWA 매니페스트 |
 | `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png` | 아이콘 |
